@@ -6,7 +6,7 @@
 }:
 
 let
-  version = "23.1.14";
+  version = "25.4.3";
   pname = "cockroachdb";
 
   # For several reasons building cockroach from source has become
@@ -18,11 +18,11 @@ let
   srcs = {
     aarch64-linux = fetchzip {
       url = "https://binaries.cockroachdb.com/cockroach-v${version}.linux-arm64.tgz";
-      hash = "sha256-cwczzmSKKQs/DN6WZ/FF6nJC82Pu47akeDqWdBMgdz0=";
+      hash = "sha256-vOtthcHyh9GSMM03grU9b72CHnVus0G0mO3bdggZp2o=";
     };
     x86_64-linux = fetchzip {
       url = "https://binaries.cockroachdb.com/cockroach-v${version}.linux-amd64.tgz";
-      hash = "sha256-goCBE+zv9KArdoMsI48rlISurUM0bL/l1OEYWQKqzv0=";
+      hash = "sha256-PjlsHdmLk7rfCFi5wqlutuvRAP0+fBTxVvd4AV4afNk=";
     };
   };
   src =
